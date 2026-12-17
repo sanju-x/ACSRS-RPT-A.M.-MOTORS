@@ -10,6 +10,9 @@ A single-file website: `index.html` holds the whole dashboard and its data (up t
 
 GitHub Pages from a private repository needs a paid plan (Pro, Team or Enterprise). On a free plan the repository must be public, and anyone with the link can see the data.
 
+## Data update page
+Four cards: ACSRS data (month sheets), Tax Invoice, ONROAD DATA and Master Branch Sheet. Each shows when it was last updated and how far its data goes, and has **Upload file** (manual) and **Update from link** (Google Drive file or folder link). Files land in "Files waiting to apply"; check the preview, then **Apply update**.
+
 ## 2. Update data from your local folder (Chrome or Edge)
 Open the site > **Data update** > "Folder on this computer" > **Choose folder** and pick `D:\ACSRS\drive data` (once).
 Next time just tap **Check folder**: new or changed Excel files are listed, tap **Bring in**, check the preview, then **Apply update**.
